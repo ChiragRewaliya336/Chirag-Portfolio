@@ -25,7 +25,7 @@ const projects = [
     description:
       "A Chrome extension that transforms the LeetCode coding experience with 10 customizable themes and a personalized interface.",
     tech: ["JavaScript", "HTML", "CSS", "Manifest V3"],
-    link: "https://github.com/ChiragRewaliya336",
+    link: "https://github.com/ChiragRewaliya336/CodeShade",
     linkLabel: "GitHub",
     symbol: "</>",
     featured: true,
