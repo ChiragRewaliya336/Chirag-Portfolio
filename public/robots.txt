@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://chirag-portfolio-2026-dun.vercel.app/sitemap.xml
