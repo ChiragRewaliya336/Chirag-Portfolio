@@ -1,167 +1,89 @@
-# Hi, I'm Chirag Rewaliya 👋
+# Chirag Portfolio
 
-### Java Developer | DSA Enthusiast | AI/ML Learner
+A modern, responsive personal portfolio website built with React and Vite.
 
-I am a BCA student passionate about software development, problem-solving, and exploring emerging technologies. I enjoy building practical projects, learning new concepts, and continuously improving my development skills.
+The website showcases my development projects, technical skills, education, and provides a way to connect with me.
 
----
+## Overview
 
-## 🚀 About Me
+This portfolio is designed with a minimal dark interface and coral accents, focusing on clean presentation, usability, and responsive design.
 
-- 🎓 BCA Student at SRM University Delhi-NCR
-- 💻 Focused on Java Development and Data Structures & Algorithms
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🌱 Continuously learning and building projects
-- 🎯 Aspiring Java Developer
+## Features
 
----
+- Responsive design for desktop, tablet, and mobile.
+- Modern dark-themed user interface.
+- Hero section with introduction.
+- Dedicated skills and education sections.
+- Featured projects with a horizontal project showcase.
+- Contact section with social and communication links.
+- Downloadable resume.
+- Smooth navigation between sections.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-**Programming Languages**
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-Java · Python · C++ · JavaScript
+## Getting Started
 
-**Web Development**
+To run this project locally:
 
-HTML · CSS · React
+**1. Clone the repository**
 
-**Database & Tools**
+```bash
+git clone https://github.com/ChiragRewaliya336/Chirag-Portfolio.git
+```
 
-MySQL · Git · GitHub · VS Code
+**2. Navigate to the project directory**
 
-**Core Concepts**
+```bash
+cd Chirag-Portfolio
+```
 
-Data Structures & Algorithms · Object-Oriented Programming
+**3. Install dependencies**
 
----
+```bash
+npm install
+```
 
-## 💻 Featured Projects
+**4. Start the development server**
 
-### 1. CodeShade
-A Chrome extension that provides multiple customizable themes for LeetCode.
-- Built using JavaScript and Chrome Extension Manifest V3.
-- Includes 10 different themes.
+```bash
+npm run dev
+```
 
-### 2. Jarvis Agent
-A Python-based voice assistant that performs tasks using speech recognition and text-to-speech.
-- Built with Python.
-- Uses SpeechRecognition and pyttsx3.
+Open the local URL provided by Vite in your browser.
 
-### 3. Campus Academic Resource Management
-A collaborative academic resource management project designed to help students access and manage academic resources.
+## Build for Production
 
-- Developed collaboratively.
-- Built using HTML, CSS, JavaScript, Node.js, Express.js and MySQL.
+```bash
+npm run build
+```
 
-### 4. Web Development Projects
-A collection of frontend projects built while learning web development.
+The production-ready files will be generated in the `dist` directory.
 
-- [Photograph Website](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Photograph)
-- [Spotify Clone](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Spotify%20Clone)
-- [YouTube Clone](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Youtube%20Clone)
+## Project Structure
 
----
+```text
+Chirag-Portfolio/
+├── public/
+│   ├── favicon.svg
+│   ├── icons.svg
+│   └── Resume.pdf
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-## 📊 GitHub Statistics
+## License
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChiragRewaliya336&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChiragRewaliya336&layout=compact&theme=transparent&hide_border=true)
-
----
-
-## 🔗 Connect With Me
-
-- **GitHub:** [ChiragRewaliya336](https://github.com/ChiragRewaliya336)
-- **LinkedIn:** [Chirag Rewaliya](https://www.linkedin.com/in/chiragrewaliya030306/)
-- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/gZPNFF77K6/)
-
----
-
-### 💡 "Keep learning, keep building, and keep growing."
-
-Thanks for visiting my profile! ⭐# Hi, I'm Chirag Rewaliya 👋
-
-### Java Developer | DSA Enthusiast | AI/ML Learner
-
-I am a BCA student passionate about software development, problem-solving, and exploring emerging technologies. I enjoy building practical projects, learning new concepts, and continuously improving my development skills.
-
----
-
-## 🚀 About Me
-
-- 🎓 BCA Student at SRM University Delhi-NCR
-- 💻 Focused on Java Development and Data Structures & Algorithms
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🌱 Continuously learning and building projects
-- 🎯 Aspiring Java Developer
-
----
-
-## 🛠️ Tech Stack
-
-**Programming Languages**
-
-Java · Python · C++ · JavaScript
-
-**Web Development**
-
-HTML · CSS · React
-
-**Database & Tools**
-
-MySQL · Git · GitHub · VS Code
-
-**Core Concepts**
-
-Data Structures & Algorithms · Object-Oriented Programming
-
----
-
-## 💻 Featured Projects
-
-### 1. CodeShade
-A Chrome extension that provides multiple customizable themes for LeetCode.
-- Built using JavaScript and Chrome Extension Manifest V3.
-- Includes 10 different themes.
-
-### 2. Jarvis Agent
-A Python-based voice assistant that performs tasks using speech recognition and text-to-speech.
-- Built with Python.
-- Uses SpeechRecognition and pyttsx3.
-
-### 3. Campus Academic Resource Management
-A collaborative academic resource management project designed to help students access and manage academic resources.
-
-- Developed collaboratively.
-- Built using HTML, CSS, JavaScript, Node.js, Express.js and MySQL.
-
-### 4. Web Development Projects
-A collection of frontend projects built while learning web development.
-
-- [Photograph Website](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Photograph)
-- [Spotify Clone](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Spotify%20Clone)
-- [YouTube Clone](https://github.com/ChiragRewaliya336/Web-projects/tree/main/Youtube%20Clone)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChiragRewaliya336&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChiragRewaliya336&layout=compact&theme=transparent&hide_border=true)
-
----
-
-## 🔗 Connect With Me
-
-- **GitHub:** [ChiragRewaliya336](https://github.com/ChiragRewaliya336)
-- **LinkedIn:** [Chirag Rewaliya](https://www.linkedin.com/in/chiragrewaliya030306/)
-- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/gZPNFF77K6/)
-
----
-
-### 💡 "Keep learning, keep building, and keep growing."
-
-Thanks for visiting my profile! ⭐
+This project is available for learning and personal reference.
